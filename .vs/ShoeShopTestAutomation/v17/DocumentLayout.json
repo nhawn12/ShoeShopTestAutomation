@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06DF5810-0F88-4A72-BA17-E7E598F77D88}|ShoeShopTestAutomation\\ShoeShopTestAutomation.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\shoeshoptestautomation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{06DF5810-0F88-4A72-BA17-E7E598F77D88}|ShoeShopTestAutomation\\ShoeShopTestAutomation.csproj|solutionrelative:shoeshoptestautomation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\unit test\\testshoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|solutionrelative:unit test\\testshoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\unit test\\test_addtocart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|solutionrelative:unit test\\test_addtocart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\unit test\\loctheogia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|solutionrelative:unit test\\loctheogia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\unit test\\chinhsuathongtintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|solutionrelative:unit test\\chinhsuathongtintests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\unit test\\adminqlnhanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|solutionrelative:unit test\\adminqlnhanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|d:\\n\u1ED9p b\u00E0i\\shoeshoptestautomation\\unit test\\admindonhangtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9927788-9B1C-4B78-8D4C-F25B63D9A4A6}|Unit test\\Unit test.csproj|solutionrelative:unit test\\admindonhangtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\ShoeShopTestAutomation\\Form1.cs",
+              "RelativeDocumentMoniker": "ShoeShopTestAutomation\\Form1.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\ShoeShopTestAutomation\\Form1.cs [Design]",
+              "RelativeToolTip": "ShoeShopTestAutomation\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T15:19:03.701Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChinhSuaThongTinTests.cs",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\ChinhSuaThongTinTests.cs",
+              "RelativeDocumentMoniker": "Unit test\\ChinhSuaThongTinTests.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\ChinhSuaThongTinTests.cs",
+              "RelativeToolTip": "Unit test\\ChinhSuaThongTinTests.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T04:11:19.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminQLNhanHang.cs",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\AdminQLNhanHang.cs",
+              "RelativeDocumentMoniker": "Unit test\\AdminQLNhanHang.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\AdminQLNhanHang.cs",
+              "RelativeToolTip": "Unit test\\AdminQLNhanHang.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T17:32:32.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDonHangtest.cs",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\AdminDonHangtest.cs",
+              "RelativeDocumentMoniker": "Unit test\\AdminDonHangtest.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\AdminDonHangtest.cs",
+              "RelativeToolTip": "Unit test\\AdminDonHangtest.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T17:57:13.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocTheoGia.cs",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\LocTheoGia.cs",
+              "RelativeDocumentMoniker": "Unit test\\LocTheoGia.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\LocTheoGia.cs",
+              "RelativeToolTip": "Unit test\\LocTheoGia.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T18:20:15.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Test_AddToCart.cs",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\Test_AddToCart.cs",
+              "RelativeDocumentMoniker": "Unit test\\Test_AddToCart.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\Test_AddToCart.cs",
+              "RelativeToolTip": "Unit test\\Test_AddToCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T17:57:23.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestShoppingCart.cs",
+              "DocumentMoniker": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\TestShoppingCart.cs",
+              "RelativeDocumentMoniker": "Unit test\\TestShoppingCart.cs",
+              "ToolTip": "D:\\n\u1ED9p b\u00E0i\\ShoeShopTestAutomation\\Unit test\\TestShoppingCart.cs",
+              "RelativeToolTip": "Unit test\\TestShoppingCart.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T16:28:15.509Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
